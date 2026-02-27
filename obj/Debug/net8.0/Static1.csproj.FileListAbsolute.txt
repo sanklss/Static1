@@ -1,0 +1,14 @@
+C:\Users\Григорий\source\repos\Back\Static1\Static1\bin\Debug\net8.0\Static1.exe
+C:\Users\Григорий\source\repos\Back\Static1\Static1\bin\Debug\net8.0\Static1.deps.json
+C:\Users\Григорий\source\repos\Back\Static1\Static1\bin\Debug\net8.0\Static1.runtimeconfig.json
+C:\Users\Григорий\source\repos\Back\Static1\Static1\bin\Debug\net8.0\Static1.dll
+C:\Users\Григорий\source\repos\Back\Static1\Static1\bin\Debug\net8.0\Static1.pdb
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.AssemblyInfoInputs.cache
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.AssemblyInfo.cs
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.csproj.CoreCompileInputs.cache
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.dll
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\refint\Static1.dll
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.pdb
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\Static1.genruntimeconfig.cache
+C:\Users\Григорий\source\repos\Back\Static1\Static1\obj\Debug\net8.0\ref\Static1.dll
