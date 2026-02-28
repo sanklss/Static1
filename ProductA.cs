@@ -7,6 +7,10 @@
         public ProductA()
         {
             s_count++;
+
+
+
+
         }
 
         public static int GetCount()
